@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Persian Grey Stone and request product information or a quotation.">
+  <title>Persian Grey Stone | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Persian Grey Stone home"><img src="images/logo.png" alt="Persian Grey Stone logo"></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+    <a  href="index.html">Home</a><a  href="products.html">Products</a><a  href="quarry.html">About Quarry</a><a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main class="page-main">
+  <div class="page-heading"><p class="eyebrow">Get in touch</p><h1>Contact & Enquiries</h1><p>Tell us about your project or request more information about our stone products.</p></div>
+  <section class="contact-layout" aria-labelledby="contact-layout-heading">
+<h2 id="contact-layout-heading" class="visually-hidden">Contact details and quotation form</h2>
+    <form id="quoteForm" class="quote-form">
+      <div id="quote-form" class="form-anchor"></div>
+      <p class="eyebrow">Request a quote</p>
+      <label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your name">
+      <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+      <label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your phone number">
+      <label for="product">Product of interest</label><select id="product" name="product" required><option value="">Choose a product</option><option>Persian Grey Slabs</option><option>Persian Grey Tiles</option><option>Light Grey Finish</option><option>Dark Grey Finish</option><option>Staircases or interior surfaces</option><option>Other / not sure yet</option></select>
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Describe your project, quantity and preferred dimensions"></textarea>
+      <label class="privacy"><input type="checkbox" id="privacy" required> I agree that my details may be used to respond to this enquiry.</label>
+      <button class="button" type="submit">Submit Request</button>
+      <p id="formMessage" class="form-message" aria-live="polite"></p>
+      <p class="privacy-note">Privacy note: this demonstration form checks the fields in your browser only. It does not send or store your details. A form-processing service must be connected before the live website can receive enquiries.</p>
+    </form>
+    <aside class="contact-info" id="contact-details">
+      <p class="eyebrow">Find us</p><h2>Location & contact details</h2>
+      <p>Use the Google Maps link included in your original Contact design to open the shared location.</p>
+      <div class="map-panel" id="location"><span class="map-pin">●</span><strong>Persian Grey Stone</strong><span>Location link from your original Figma prototype</span></div>
+      <a class="button map-button" href="https://maps.app.goo.gl/kHYmjJe7hLjSks4cA" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+      <p class="small-note">This is the Google Maps short link shown in your original Figma Contact design. Open it and confirm that the pin points to the correct business or quarry location before publishing.</p>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer">
+  <a href="contact.html#contact-details"><span class="footer-icon">☎</span><span>Contact</span></a>
+  <a href="contact.html#quote-form"><span class="footer-icon">✉</span><span>Request Quote</span></a>
+  <a href="quarry.html#gallery"><span class="footer-icon">▧</span><span>Gallery</span></a>
+  <a href="contact.html#location"><span class="footer-icon">●</span><span>Location</span></a>
+</footer>
+</body>
+</html>
